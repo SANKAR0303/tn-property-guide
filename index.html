@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TN Property Guide</title>
+<meta name="claude:search" content="TN Property Guide is a Tamil Nadu real estate news site. Read source-checked property news for Chennai, Coimbatore and other cities, filter by city and topic, and register free for updates. A navy and gold news page where each story is marked confirmed, proposed or as listed.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+/* Layout idea: news site. Header, register strip, filters, then one column of dated stories with a status pill. */
+:root{--bg:#f4f6fb;--panel:#ffffff;--ink:#0e1b33;--muted:#5b6880;--line:#d9dfeb;--gold:#f4b942;--ok:#1b7a43;--warn:#a85b00;--info:#2b5fb8;--chip:#e9edf6;
+--display:"Poppins","Segoe UI",Arial,sans-serif;--body:"Source Sans 3","Segoe UI",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0a1426;--panel:#13213d;--ink:#eef2fa;--muted:#a3b1cb;--line:#2a3b5e;--ok:#5fd08e;--warn:#ffb454;--info:#8fb6ff;--chip:#1c2d50}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0a1426;--panel:#13213d;--ink:#eef2fa;--muted:#a3b1cb;--line:#2a3b5e;--ok:#5fd08e;--warn:#ffb454;--info:#8fb6ff;--chip:#1c2d50}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.5 var(--body)}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+a{color:var(--info)}button{font:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:#0e1b33;color:#fff;border-bottom:4px solid #f4b942}
+.top .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;padding-top:14px;padding-bottom:14px}
+.brand{font:700 22px var(--display)}.brand b{color:#f4b942}
+.top nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin-left:auto}
+.top nav a{color:#dfe6f5;text-decoration:none;font-weight:600}.top nav a:hover{color:#f4b942}
+.btn{display:inline-block;background:#f4b942;color:#0e1b33;border-radius:10px;padding:11px 20px;font:700 16px var(--display);text-decoration:none}
+</style>
+<header class="top"><div class="wrap">
+  <div class="brand">TN <b>Property Guide</b></div>
+  <nav aria-label="Sections"><a href="#news">News</a><a href="#register">Register free</a><a href="https://www.instagram.com/tn.property.guide/">Instagram</a><a href="https://whatsapp.com/channel/0029VbERUjoKwqSJWpTl0Y1m">WhatsApp channel</a></nav>
+</div></header>
+
+<style>
+.intro{padding:26px 0 6px}
+.intro h1{font-size:clamp(26px,4.4vw,36px);line-height:1.15}
+.intro p{color:var(--muted);max-width:62ch;margin:8px 0 0}
+.cta{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:12px;padding:16px 18px;margin:18px 0 6px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+.cta div{flex:1 1 300px}.cta strong{font-family:var(--display)}
+.cta span{display:block;color:var(--muted);font-size:15.5px}
+</style>
+<section class="intro wrap">
+  <h1>Tamil Nadu property news, checked at the source</h1>
+  <p>Launches, metro and road projects, home loan rates and RERA updates for Chennai, Coimbatore and the rest of the state. Every story says how well it is confirmed.</p>
+  <div class="cta" id="register">
+    <div><strong>Get updates free</strong><span>Register once with your name, email and phone number. We send property updates only, and never sell or share your details.</span></div>
+    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScRx2K1yPymKCakVSsc5RlZ0UpRhnR5wVl4DADJdv1aM2xjuQ/viewform">Register free</a>
+  </div>
+</section>
+
+<style>
+.filters{padding:14px 0 4px}
+.row{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin-bottom:10px}
+.lbl{font:600 13.5px var(--display);color:var(--muted);min-width:56px;text-transform:uppercase;letter-spacing:.6px}
+.chip{border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:6px 14px;cursor:pointer;font-weight:600}
+.chip[aria-pressed="true"]{background:#0e1b33;color:#fff;border-color:#f4b942;box-shadow:inset 0 0 0 1px #f4b942}
+.count{color:var(--muted);font-weight:600;margin:6px 0 12px}
+.story{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:14px}
+.story .meta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;color:var(--muted);font-size:15px;margin-bottom:6px}
+.story h2{font-size:21px;line-height:1.28;margin-bottom:6px}
+.story p{margin:6px 0;max-width:68ch}
+.story .means{border-top:1px dashed var(--line);padding-top:8px;margin-top:10px}
+.story .means b{font-family:var(--display);font-size:14px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);display:block}
+.story .src{color:var(--muted);font-size:15px}
+.pill{display:inline-block;border-radius:999px;padding:1px 10px;font-size:13.5px;font-weight:600;border:1px solid currentColor}
+.pill.confirmed{color:var(--ok)}.pill.proposed{color:var(--warn)}.pill.listed{color:var(--info)}
+.tag{background:var(--chip);border-radius:6px;padding:1px 8px;font-weight:600;color:var(--ink)}
+.empty{background:var(--panel);border:1px dashed var(--line);border-radius:12px;padding:20px;color:var(--muted)}
+.key{color:var(--muted);font-size:15px;margin:18px 0 0}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:15px;padding:18px 0 30px;margin-top:26px}
+</style>
+<section class="filters wrap" id="news">
+  <div class="row"><span class="lbl">City</span><span id="cityChips" class="row" style="margin:0"></span></div>
+  <div class="row"><span class="lbl">Topic</span><span id="catChips" class="row" style="margin:0"></span></div>
+  <div class="count" id="count" aria-live="polite">Loading news…</div>
+  <div id="stories"></div>
+  <p class="key"><span class="pill confirmed">Confirmed</span> official source, or two reliable outlets agree. <span class="pill proposed">Proposed</span> planned or reported, not approved. <span class="pill listed">As listed</span> taken from listings, not checked with the regulator.</p>
+</section>
+<footer><div class="wrap">TN Property Guide. Informational only, based on publicly available information. Not financial or legal advice, and not an advertisement for any project. Verify every project on rera.tn.gov.in before booking. Contact: ask.tnpropertyguide@gmail.com</div></footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const LABEL={confirmed:"Confirmed",proposed:"Proposed",listed:"As listed"};
+let NEWS=[],state={city:"All",cat:"All"};
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+function chips(box,items,cur,on){box.textContent="";items.forEach(v=>{const b=el("button","chip",v);b.type="button";b.setAttribute("aria-pressed",v===cur);b.onclick=()=>on(v);box.appendChild(b)})}
+function fmt(d){const m=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],p=String(d).split("-");return p.length===3?(+p[2])+" "+m[+p[1]-1]+" "+p[0]:d}
+function render(){
+  const cities=["All"].concat([...new Set(NEWS.map(n=>n.city))]), cats=["All"].concat([...new Set(NEWS.map(n=>n.cat))]);
+  chips($("cityChips"),cities,state.city,v=>{state.city=v;render()});
+  chips($("catChips"),cats,state.cat,v=>{state.cat=v;render()});
+  const list=NEWS.filter(n=>(state.city==="All"||n.city===state.city)&&(state.cat==="All"||n.cat===state.cat)).sort((a,b)=>a.date<b.date?1:-1);
+  $("count").textContent=list.length+(list.length===1?" story":" stories");
+  const box=$("stories");box.textContent="";
+  if(!list.length){box.appendChild(el("div","empty","No stories match these filters yet."));return}
+  list.forEach(n=>{const a=el("article","story"),m=el("div","meta");
+    const st=LABEL[n.status]?n.status:"listed";
+    m.appendChild(el("span","pill "+st,LABEL[st]));m.appendChild(el("span","tag",n.cat));m.appendChild(el("span",null,n.city));m.appendChild(el("span",null,fmt(n.date)));
+    a.appendChild(m);a.appendChild(el("h2",null,n.title));a.appendChild(el("p",null,n.text));
+    if(n.means){const w=el("div","means");w.appendChild(el("b",null,"What it means"));w.appendChild(el("span",null,n.means));a.appendChild(w)}
+    a.appendChild(el("p","src","Source: "+n.source));box.appendChild(a)});
+}
+fetch("news.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{NEWS=Array.isArray(d)?d:[];render()}).catch(()=>{$("count").textContent="The news list could not be loaded. Reload the page to try again."});
+</script>
+</body>
+</html>
